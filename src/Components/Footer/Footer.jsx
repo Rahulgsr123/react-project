@@ -25,7 +25,7 @@ const Footer = () => {
         <li>Legal Notices</li>
         <li>Cookie Preferences</li>
         <li>Corporate Information</li>
-        <li>Contact Us</li>
+        <li>Contact us</li>
       </ul>
       <p className="copyright-text">@1997-2025 Netflix, Inc.</p>
     </div>
